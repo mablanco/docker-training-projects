@@ -43,7 +43,7 @@ services:
         condition: service_healthy
 
   db:
-    image: mariadb:11.8.9
+    image: mariadb:11.8.10
     command: ["--transaction-isolation=READ-COMMITTED", "--innodb-log-file-size=256M"]
     environment:
       MARIADB_RANDOM_ROOT_PASSWORD: "1"
